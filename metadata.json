@@ -1,0 +1,6 @@
+{
+  "name": "Vantage Admin",
+  "description": "Vantage Admin performance analytics dashboard for active subscriptions, conversion pipeline, message attribution, and team leaderboard reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
